@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-void-bg text-void-text font-grotesk antialiased;
+    margin: 0;
+  }
+  #root {
+    width: 100%;
+    text-align: left;
+  }
+  ::selection {
+    background-color: #00FF88;
+    color: #0A0A0A;
+  }
+}
